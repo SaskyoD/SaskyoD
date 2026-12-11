@@ -86,15 +86,6 @@ const francieleDias = {
 
 ---
 
-### 🏆 Conquistas
-
-<div align="center">
-  <a href="https://github.com/SaskyoD">
-    <img src="https://github-profile-trophy.vercel.app/?username=SaskyoD&theme=algolia&no-frame=false&no-bg=true&margin-w=10&margin-h=10&row=1&column=6" alt="Troféus do GitHub" />
-  </a>
-</div>
-
----
 
 ### 🐍 Animação de Contribuições
 
