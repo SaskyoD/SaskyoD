@@ -6,7 +6,7 @@
 <!-- Texto com Efeito de Digitação (Readme Typing SVG) -->
 <div align="center">
   <a href="https://github.com/SaskyoD">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2AB3A6&center=true&vCenter=true&width=680&lines=Ol%C3%A1%2C+eu+sou+a+Franciele+Dias!+%F0%9F%91%8B;Foco+principal+em+Node.js%2C+JavaScript%2C+HTML5+e+CSS3;Conhecimentos+em+Java+%26+C%23+%E2%9A%99%EF%B8%8F;Desenvolvimento+%C3%81gil+com+Scrum+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2AB3A6&center=true&vCenter=true&width=680&lines=Ol%C3%A1%2C+eu+sou+a+Franciele+Dias!+%F0%9F%91%8B;Foco+principal+em+Node.js%2C+JavaScript%2C+HTML5+e+CSS3;Conhecimentos+em+Java+%26+C%23;Desenvolvimento+%C3%81gil+com+Scrum" alt="Typing SVG" />
   </a>
 </div>
 
