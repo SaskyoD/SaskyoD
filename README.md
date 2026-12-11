@@ -28,18 +28,9 @@
 
 ### 👩‍💻 Sobre mim
 
-```javascript
-const francieleDias = {
-  nome: "Franciele Dias",
-  focoPrincipal: ["Node.js", "JavaScript", "HTML5", "CSS3"],
-  outrasLinguagens: ["Java", "C#"],
-  metodologiaAgil: {
-    framework: "Scrum",
-    praticas: ["Sprints", "Daily Meetings", "Backlog", "Entrega Contínua"]
-  },
-  objetivo: "Criar aplicações modernas, escaláveis e bem estruturadas."
-};
-```
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=1800&pause=300&color=2AB3A6&background=0D1117&multiline=true&repeat=false&width=760&height=210&lines=%C2%A0%C2%A0%2F%2F+sobre-mim.js;%C2%A0%C2%A0const+francieleDias+%3D+%7B;%C2%A0%C2%A0%C2%A0%C2%A0formacao%3A+%22Diversos+cursos+realizados+no+Senac%22%2C;%C2%A0%C2%A0%C2%A0%C2%A0experiencia%3A+%5B%22Atua%C3%A7%C3%A3o+profissional+com+c%C3%B3digos%22%2C+%22Impress%C3%A3o+3D%22%5D%2C;%C2%A0%C2%A0%C2%A0%C2%A0focoPrincipal%3A+%5B%22Node.js%22%2C+%22JavaScript%22%2C+%22HTML5%22%2C+%22CSS3%22%5D%2C;%C2%A0%C2%A0%C2%A0%C2%A0outrasSkills%3A+%5B%22Java%22%2C+%22C%23%22%2C+%22Scrum%22%5D%2C;%C2%A0%C2%A0%C2%A0%C2%A0valores%3A+%22Empresas+s%C3%A9rias+que+valorizam+o+compromisso+profissional%22%2C;%C2%A0%C2%A0%C2%A0%C2%A0motivacao%3A+%22Desafios+que+colocam+minhas+compet%C3%AAncias+em+pr%C3%A1tica%22;%C2%A0%C2%A0%7D" alt="Sobre mim em código animado" />
+</div>
 
 ---
 
