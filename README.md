@@ -55,28 +55,25 @@
 
 ### 📊 Estatísticas no GitHub
 
-<!-- GitHub Readme Stats & Top Langs -->
+<!-- Estatísticas Gerais e Linguagens (geradas localmente via GitHub Actions) -->
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=SaskyoD&show_icons=true&include_all_commits=true&count_private=true&locale=pt-br&bg_color=0D1117&title_color=2AB3A6&icon_color=2AB3A6&text_color=C9D1D9&border_color=2AB3A6&border_radius=10" alt="Estatísticas do GitHub de SaskyoD" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaskyoD&layout=compact&langs_count=8&locale=pt-br&bg_color=0D1117&title_color=2AB3A6&text_color=C9D1D9&border_color=2AB3A6&border_radius=10" alt="Linguagens mais usadas por SaskyoD" />
+  <img height="175em" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub de SaskyoD" />
+  <img height="175em" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens mais usadas por SaskyoD" />
 </div>
 
 <br/>
 
-<!-- GitHub Streak Stats -->
+<!-- GitHub Streak Stats (servidor dedicado demolab) -->
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SaskyoD&locale=pt_BR&background=0D1117&border=2AB3A6&stroke=2AB3A6&ring=2AB3A6&fire=2AB3A6&currStreakLabel=2AB3A6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10" alt="Sequência de contribuições" />
 </div>
 
 <br/>
 
-<!-- GitHub Activity Graph -->
+<!-- Gráfico de Atividades e Resumo do Perfil (gerado localmente via GitHub Actions) -->
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SaskyoD&bg_color=0D1117&color=2AB3A6&line=2AB3A6&point=FFFFFF&area=true&area_color=2AB3A6&hide_border=false&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de atividades" />
+  <img width="95%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Gráfico de atividades de SaskyoD" />
 </div>
-
----
-
 
 ### 🐍 Animação de Contribuições
 
